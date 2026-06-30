@@ -8,5 +8,8 @@
 <body>
     <h3>hallo dunia</h3>
     <p>lorem wkwkkw</p>
+    <ul>
+        <li>kamu hebat</li>
+    </ul>
 </body>
 </html>
